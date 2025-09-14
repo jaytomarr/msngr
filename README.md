@@ -11,7 +11,21 @@ Real-time chat application built using **Flutter**, **Firebase**, and **Riverpod
 - **Firebase Auth** (Phone OTP)  
 - **Cloud Firestore** (Real-time database)  
 - **Firebase Storage** (Media uploads)  
+- **Firebase Functions** (Live User Status)  
 - **Riverpod** (State management)  
+
+## Screenshots
+
+<div align="left">
+  <img src="screenshots/1.png" alt="" width="200"/>
+  <img src="screenshots/2.png" alt="" width="200"/>
+  <img src="screenshots/3.png" alt="" width="200"/>
+  <img src="screenshots/5.png" alt="" width="200"/>
+  <img src="screenshots/6.png" alt="" width="200"/>
+  <img src="screenshots/7.png" alt="" width="200"/>
+  <img src="screenshots/9.png" alt="" width="200"/>
+  <img src="screenshots/8.png" alt="" width="200"/>
+</div>
 
 ## Dependencies
 
